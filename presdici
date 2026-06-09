@@ -1,0 +1,189 @@
+graph LR
+    A[Accueil] --> B[Notre Histoire]
+    A --> C[Menus]
+    A --> D[Nos Producteurs]
+    A --> E[Nos Engagements]
+    A --> F[Galerie]
+    A --> G[Réservation]
+    A --> H[Contact]
+    G --> I[Formulaire Réservation]<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Près d'Ici – Restaurant Locavore Milly-la-Forêt</title>
+  <meta name="description" content="Près d'Ici, restaurant semi-gastronomique locavore à Milly-la-Forêt. Menu de saison, producteurs locaux, écoresponsable.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico">
+  <!-- Google Font (exemple) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <!-- Feuille de style -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Balises Open Graph / Twitter (pour partage social) -->
+  <meta property="og:title" content="Près d'Ici – Restaurant Locavore à Milly-la-Forêt">
+  <meta property="og:description" content="Cuisine semi-gastronomique de saison, produits locaux dans un rayon de 100 km.">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Données structurées JSON-LD pour Google (exemple type Restaurant) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Pr\u00e8s d'Ici",
+    "image": ["https://example.com/images/hero.jpg"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "61 rue Langlois",
+      "addressLocality": "Milly-la-For\u00eat",
+      "addressRegion": "Essonne",
+      "postalCode": "91490",
+      "addressCountry": "FR"
+    },
+    "telephone": "+33658286293",
+    "servesCuisine": "Cuisine fran\u00e7aise",
+    "priceRange": "€€",
+    "url": "https://presdici.example.com",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "12:00",
+        "closes": "14:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "19:00",
+        "closes": "22:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- En-tête commun -->
+  <header>
+    <a href="index.html"><img src="images/logo.png" alt="Logo Pr\u00e8s d'Ici"></a>
+    <nav>
+      <ul>
+        <li><a href="histoire.html">Notre Histoire</a></li>
+        <li><a href="menus.html">Menus</a></li>
+        <li><a href="producteurs.html">Producteurs</a></li>
+        <li><a href="engagements.html">Engagements</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="reservation.html">R\u00e9servation</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Bannière immersive -->
+  <section class="hero">
+    <img src="images/hero.jpg" alt="Salle du restaurant Pr\u00e8s d'Ici avec d\u00e9cor v\u00e9g\u00e9tal">
+    <div class="hero-text">
+      <h1>Pr\u00e8s d'Ici</h1>
+      <p><em>Du champ \u00e0 l'assiette</em></p>
+      <a href="reservation.html" class="btn">R\u00e9server</a>
+    </div>
+  </section>
+
+  <!-- Section Présentation rapide -->
+  <main>
+    <section>
+      <h2>Votre restaurant locavore \u00e0 Milly-la-For\u00eat</h2>
+      <p>Notre ambition est de proposer une cuisine semi-gastronomique exclusivement \u00e0 base de produits locaux (moins de 100 km) et de saison. Plongez dans l'ambiance unique de Pr\u00e8s d'Ici, face aux Halles de Milly, o\u00f9 chaque plat raconte l'histoire de nos producteurs.</p>
+    </section>
+    <!-- Autres sections (mise en avant des menus, etc.) -->
+  </main>
+
+  <!-- Pied de page commun -->
+  <footer>
+    <p>&copy; 2026 Pr\u00e8s d'Ici - Tous droits r\u00e9serv\u00e9s</p>
+    <p>Adresse: 61 rue Langlois, 91490 Milly-la-For\u00eat | T\u00e9l: 06 58 28 62 93</p>
+    <p>
+      <a href="https://instagram.com/presd_ici" target="_blank">Instagram</a>
+    </p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
+
+    H --> J[Mentions Légales]
+:root {
+  --beige: #fdf9f0;
+  --vert-sauge: #7a9e72;
+  --vert-foret: #40634a;
+  --bois: #d2ba90;
+  --gris: #333;
+}
+body {
+  margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--beige);
+  color: var(--gris);
+}
+/* En-tête */
+header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 20px; background-color: var(--beige);
+  border-bottom: 1px solid var(--bois);
+}
+header img { height: 60px; }
+/* Navigation */
+nav ul {
+  list-style: none; display: flex; gap: 15px;
+}
+nav a {
+  text-decoration: none; color: var(--vert-foret);
+  font-weight: bold;
+}
+nav a:hover { color: var(--vert-sauge); }
+/* Bannière héros */
+.hero { position: relative; text-align: center; color: white; }
+.hero img {
+  width: 100%; max-height: 500px; object-fit: cover;
+  filter: brightness(0.6);
+}
+.hero-text {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+}
+.hero-text h1 {
+  font-family: 'Playfair Display', serif; font-size: 3em;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+}
+.hero-text .btn {
+  margin-top: 15px; padding: 10px 25px; background: var(--vert-sauge);
+  border: none; color: white; font-size: 1.2em; cursor: pointer;
+}
+.hero-text .btn:hover {
+  background: var(--vert-foret);
+}
+/* Pied de page */
+footer {
+  background-color: var(--beige);
+  text-align: center; padding: 20px;
+  border-top: 1px solid var(--bois);
+  font-size: 0.9em;
+}
+/* Responsive */
+@media(max-width:768px) {
+  nav ul { flex-direction: column; }
+  .hero-text h1 { font-size: 2em; }
+}
+<!-- Formulaire de la page reservation.html -->
+<form action="https://formspree.io/f/votreFormID" method="POST">
+  <label>Nom:<input type="text" name="name" required></label>
+  <label>Email:<input type="email" name="email" required></label>
+  <label>Date et heure:<input type="datetime-local" name="datetime"></label>
+  <label>Nombre de personnes:<input type="number" name="guests"></label>
+  <label>Message:<textarea name="message"></textarea></label>
+  <button type="submit">Envoyer</button>
+</form>
+<form name="reservation" method="POST" data-netlify="true">
+  <!-- champs du formulaire -->
+  <input type="hidden" name="form-name" value="reservation">
+  <!-- ... autres champs ... -->
+  <button type="submit">R\u00e9server</button>
+</form>
+
